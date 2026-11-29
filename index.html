@@ -1,1 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Developer Portfolio | Frontend, WordPress & Web Tools</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header { margin-bottom: 2.5rem; border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; }
+    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    .subtitle { color: var(--muted); font-size: 1.1rem; margin-bottom: 1rem; }
+    .badges span {
+      display: inline-block;
+      background: #e0e7ff;
+      color: #1e40af;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin: 0.25rem 0.25rem 0 0;
+    }
+    h2 { font-size: 1.4rem; margin-bottom: 1rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2.5rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card h3 { margin-bottom: 0.5rem; font-size: 1.15rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
+    .card a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .card a:hover, .card a:focus { text-decoration: underline; }
+    .cookie-banner {
+      position: fixed;
+      bottom: 1rem;
+      left: 1rem;
+      right: 1rem;
+      max-width: 860px;
+      margin: 0 auto;
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 1rem 1.25rem;
+      border-radius: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    .cookie-banner[hidden] { display: none; }
+    .btn-group { display: flex; gap: 0.5rem; }
+    button {
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-accept { background: #2563eb; color: #fff; }
+    .btn-decline { background: #334155; color: #f8fafc; }
+    button:focus { outline: 3px solid #93c5fd; outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>[Your Full Name]</h1>
+      <p class="subtitle">
+        Web Developer with 22 years of experience in Frontend UI, WordPress Customization, GDPR/WCAG Compliance &amp; Browser-Based Web Tools.
+      </p>
+      <div class="badges" aria-label="Core Technical Skills">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript (ES6+)</span>
+        <span>React &amp; Vite</span>
+        <span>WordPress</span>
+        <span>PHP</span>
+        <span>WCAG &amp; GDPR</span>
+      </div>
+    </header>
+
+    <section aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Selected Web Applications &amp; Tools</h2>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <h3>SpeechType.in</h3>
+            <p>Multilingual speech-to-text web app built with the browser Web Speech API, custom language selection UI, and responsive styling.</p>
+          </div>
+          <a href="https://speechtype.in" target="_blank" rel="noopener noreferrer">Visit Live Site &rarr;</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>ImgConvert.in</h3>
+            <p>Client-side online image conversion suite processing files directly in the browser for fast performance and user privacy.</p>
+          </div>
+          <a href="https://imgconvert.in" target="_blank" rel="noopener noreferrer">Visit Live Site &rarr;</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>React Image Tool (Webview)</h3>
+            <p>Single-page image processing utility built with Vite and React, deployed via GitHub Pages.</p>
+          </div>
+          <a href="https://github.io" target="_blank" rel="noopener noreferrer">View Live Demo &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <footer style="color: var(--muted); font-size: 0.9rem;">
+      <p>
+        GitHub: <a href="https://github.com" target="_blank" rel="noopener noreferrer">://github.com</a> |
+        <button type="button" id="reset-cookies" style="background:none; color:var(--primary); padding:0; text-decoration:underline;">
+          Cookie Preferences
+        </button>
+      </p>
+    </footer>
+  </main>
+
+  <!-- WCAG-Accessible GDPR Cookie Consent Banner -->
+  <aside id="cookie-banner" class="cookie-banner" role="region" aria-label="Cookie Consent" hidden>
+    <p style="font-size: 0.9rem; max-width: 580px;">
+      This portfolio uses essential browser storage only to remember your privacy preference. No tracking cookies are loaded without consent.
+    </p>
+    <div class="btn-group">
+      <button type="button" class="btn-accept" id="accept-cookies">Accept</button>
+      <button type="button" class="btn-decline" id="decline-cookies">Essential Only</button>
+    </div>
+  </aside>
+
+  <script>
+    // Select DOM elements needed for GDPR banner control
+    const banner = document.getElementById('cookie-banner');
+    const acceptBtn = document.getElementById('accept-cookies');
+    const declineBtn = document.getElementById('decline-cookies');
+    const resetBtn = document.getElementById('reset-cookies');
+    const STORAGE_KEY = 'gdpr_consent_choice';
+
+    // Show banner only if user has not saved a choice yet
+    function checkConsent() {
+      const savedChoice = localStorage.getItem(STORAGE_KEY);
+      if (!savedChoice) {
+        banner.hidden = false;
+      }
+    }
+
+    // Save user choice and hide banner
+    function saveConsent(choice) {
+      localStorage.setItem(STORAGE_KEY, choice);
+      banner.hidden = true;
+    }
+
+    acceptBtn.addEventListener('click', () => saveConsent('accepted'));
+    declineBtn.addEventListener('click', () => saveConsent('essential_only'));
+
+    // Allow users to reopen preferences anytime (GDPR requirement)
+    resetBtn.addEventListener('click', () => {
+      localStorage.removeItem(STORAGE_KEY);
+      banner.hidden = false;
+      acceptBtn.focus();
+    });
+
+    // Accessibility: allow closing/deferring banner with Escape key
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !banner.hidden) {
+        banner.hidden = true;
+      }
+    });
+
+    checkConsent();
+  </script>
+</body>
+</html>
 
